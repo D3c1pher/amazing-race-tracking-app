@@ -33,6 +33,7 @@ Utility availability is configured through the optional `utility` entry on a sta
 - `stopwatch`
 - `countdown`
 - `lava-crossing`
+- `agni-kai`
 
 Each tool stores versioned state locally on the coordinator's phone. Removing the `utility` entry removes the tool action from that station without changing the card component or routes.
 

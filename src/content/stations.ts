@@ -144,6 +144,11 @@ export const gameStations = [
     title: 'Agni Kai Trial',
     element: 'fire',
     accentColor: '#983010',
+    utility: {
+      kind: 'agni-kai',
+      label: 'Open Fire Master Tool',
+      route: '/stations/agni-kai/tool',
+    },
     pages: [
       {
         id: 'agni-kai-1',
