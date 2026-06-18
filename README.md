@@ -26,6 +26,16 @@ Keep replacement images at the dimensions recorded in the catalog. If the dimens
 
 These catalog files also control titles, ordering, element themes, labels, and multi-page documents. UI components do not need to change when content changes.
 
+## Coordinator utilities
+
+Utility availability is configured through the optional `utility` entry on a station in `src/content/stations.ts`. Supported utility kinds are:
+
+- `stopwatch`
+- `countdown`
+- `lava-crossing`
+
+Each tool stores versioned state locally on the coordinator's phone. Removing the `utility` entry removes the tool action from that station without changing the card component or routes.
+
 ## GitHub Pages
 
 The app uses hash routes and the `/amazing-race-tracking-app/` Vite base path. Pushing `main` runs `.github/workflows/deploy.yml`. Enable **GitHub Actions** as the Pages source in the repository settings before the first deployment.

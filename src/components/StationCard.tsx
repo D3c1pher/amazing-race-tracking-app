@@ -13,10 +13,9 @@ export function StationCard({ station }: StationCardProps) {
   } as CSSProperties;
 
   return (
-    <Link
+    <article
       className="station-card"
       style={stationStyle}
-      to={`/stations/${station.id}`}
     >
       <span className="station-card__number">Trial {station.order.toString().padStart(2, '0')}</span>
       <ElementMark element={station.element} />
@@ -24,10 +23,18 @@ export function StationCard({ station }: StationCardProps) {
         <span className="station-card__element">{station.element} station</span>
         <span className="station-card__title">{station.title}</span>
       </span>
-      <span className="station-card__action">
-        View instructions
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
-      </span>
-    </Link>
+      <div className="station-card__actions">
+        <Link className="station-action station-action--instructions" to={`/stations/${station.id}`}>
+          Instructions
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+        </Link>
+        {station.utility && (
+          <Link className="station-action station-action--utility" to={station.utility.route}>
+            {station.utility.label}
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </Link>
+        )}
+      </div>
+    </article>
   );
 }

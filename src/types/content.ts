@@ -9,7 +9,10 @@ export interface DocumentPage {
   intrinsicHeight: number;
 }
 
+export type StationUtilityKind = 'stopwatch' | 'countdown' | 'lava-crossing';
+
 export interface StationUtility {
+  kind: StationUtilityKind;
   label: string;
   route: string;
 }

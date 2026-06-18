@@ -12,6 +12,11 @@ export const gameStations = [
     title: 'Seismic Sense Trial',
     element: 'earth',
     accentColor: '#507020',
+    utility: {
+      kind: 'stopwatch',
+      label: 'Open Stopwatch',
+      route: '/stations/seismic-sense/tool',
+    },
     pages: [
       {
         id: 'seismic-sense-1',
@@ -28,6 +33,11 @@ export const gameStations = [
     title: 'Lava Crossing Trial',
     element: 'earth',
     accentColor: '#58575d',
+    utility: {
+      kind: 'lava-crossing',
+      label: 'Open Opportunity Timer',
+      route: '/stations/lava-crossing/tool',
+    },
     pages: [
       {
         id: 'lava-crossing-1',
@@ -92,6 +102,11 @@ export const gameStations = [
     title: 'Air Gauntlet Trial',
     element: 'air',
     accentColor: '#905020',
+    utility: {
+      kind: 'stopwatch',
+      label: 'Open Stopwatch',
+      route: '/stations/air-gauntlet/tool',
+    },
     pages: [
       {
         id: 'air-gauntlet-1',
@@ -108,6 +123,11 @@ export const gameStations = [
     title: 'Lightning Redirection Trial',
     element: 'fire',
     accentColor: '#d0a010',
+    utility: {
+      kind: 'countdown',
+      label: 'Open Countdown Timer',
+      route: '/stations/lightning-redirection/tool',
+    },
     pages: [
       {
         id: 'lightning-redirection-1',
