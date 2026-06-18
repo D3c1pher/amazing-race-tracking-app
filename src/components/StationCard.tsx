@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import type { GameStation } from '../types/content';
 import { ElementMark } from './ElementMark';
@@ -7,10 +8,16 @@ interface StationCardProps {
 }
 
 export function StationCard({ station }: StationCardProps) {
-  const pageLabel = station.pages.length > 1 ? `${station.pages.length} pages` : 'Instructions';
+  const stationStyle = {
+    '--station-color': station.accentColor,
+  } as CSSProperties;
 
   return (
-    <Link className={`station-card station-card--${station.element}`} to={`/stations/${station.id}`}>
+    <Link
+      className="station-card"
+      style={stationStyle}
+      to={`/stations/${station.id}`}
+    >
       <span className="station-card__number">Trial {station.order.toString().padStart(2, '0')}</span>
       <ElementMark element={station.element} />
       <span className="station-card__content">
@@ -18,7 +25,7 @@ export function StationCard({ station }: StationCardProps) {
         <span className="station-card__title">{station.title}</span>
       </span>
       <span className="station-card__action">
-        {pageLabel}
+        View instructions
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
       </span>
     </Link>

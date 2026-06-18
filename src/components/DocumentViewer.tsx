@@ -51,7 +51,6 @@ export function DocumentViewer({ eyebrow, title, pages }: DocumentViewerProps) {
       <header className="document-viewer__header">
         <p>{eyebrow}</p>
         <h1>{title}</h1>
-        <span>{pages.length === 1 ? '1 page' : `${pages.length} pages`}</span>
       </header>
 
       {pages.length > 1 && (

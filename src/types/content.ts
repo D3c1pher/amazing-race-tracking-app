@@ -19,6 +19,7 @@ export interface GameStation {
   order: number;
   title: string;
   element: ElementTheme;
+  accentColor: `#${string}`;
   pages: readonly DocumentPage[];
   utility?: StationUtility;
 }

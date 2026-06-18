@@ -273,10 +273,6 @@ img {
   transform: translateY(2px);
 }
 
-.station-card--water { --station-color: var(--water); }
-.station-card--air { --station-color: var(--air); }
-.station-card--fire { --station-color: var(--fire); }
-
 .station-card__number {
   position: absolute;
   top: 0.38rem;
@@ -398,13 +394,6 @@ img {
   font-family: 'Trade Winds', fantasy;
   font-size: clamp(1.65rem, 7vw, 3.25rem);
   font-weight: 400;
-}
-
-.document-viewer__header span {
-  color: #c8ac78;
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 
 .page-jump {

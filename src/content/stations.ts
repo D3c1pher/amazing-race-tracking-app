@@ -11,6 +11,7 @@ export const gameStations = [
     order: 1,
     title: 'Seismic Sense Trial',
     element: 'earth',
+    accentColor: '#507020',
     pages: [
       {
         id: 'seismic-sense-1',
@@ -26,6 +27,7 @@ export const gameStations = [
     order: 2,
     title: 'Lava Crossing Trial',
     element: 'earth',
+    accentColor: '#58575d',
     pages: [
       {
         id: 'lava-crossing-1',
@@ -41,6 +43,7 @@ export const gameStations = [
     order: 3,
     title: 'Precision Flow Trial',
     element: 'water',
+    accentColor: '#284088',
     pages: [
       {
         id: 'precision-flow-1',
@@ -56,6 +59,7 @@ export const gameStations = [
     order: 4,
     title: 'Tui and La Trial',
     element: 'water',
+    accentColor: '#406058',
     pages: [
       {
         id: 'tui-and-la-1',
@@ -71,6 +75,7 @@ export const gameStations = [
     order: 5,
     title: 'Wind Orb Pass Trial',
     element: 'air',
+    accentColor: '#d07010',
     pages: [
       {
         id: 'wind-orb-pass-1',
@@ -86,6 +91,7 @@ export const gameStations = [
     order: 6,
     title: 'Air Gauntlet Trial',
     element: 'air',
+    accentColor: '#905020',
     pages: [
       {
         id: 'air-gauntlet-1',
@@ -101,6 +107,7 @@ export const gameStations = [
     order: 7,
     title: 'Lightning Redirection Trial',
     element: 'fire',
+    accentColor: '#d0a010',
     pages: [
       {
         id: 'lightning-redirection-1',
@@ -116,6 +123,7 @@ export const gameStations = [
     order: 8,
     title: 'Agni Kai Trial',
     element: 'fire',
+    accentColor: '#983010',
     pages: [
       {
         id: 'agni-kai-1',
